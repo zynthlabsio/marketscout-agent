@@ -1,0 +1,40 @@
+{
+ "status": {
+  "timestamp": "2026-12-07T06:30:00.000Z",
+  "error_code": 0,
+  "error_message": null,
+  "elapsed": 12,
+  "credit_count": 1,
+  "notice": null
+ },
+ "data": {
+  "active_cryptocurrencies": 15234,
+  "total_cryptocurrencies": 32411880,
+  "active_market_pairs": 912345,
+  "active_exchanges": 812,
+  "total_exchanges": 2145,
+  "eth_dominance": 12.48,
+  "btc_dominance": 57.21,
+  "eth_dominance_yesterday": 12.31,
+  "btc_dominance_yesterday": 57.36,
+  "eth_dominance_24h_percentage_change": 0.17,
+  "btc_dominance_24h_percentage_change": -0.15,
+  "defi_volume_24h": 8900000000,
+  "defi_market_cap": 118000000000,
+  "stablecoin_volume_24h": 74000000000,
+  "stablecoin_market_cap": 262400000000,
+  "derivatives_volume_24h": 96000000000,
+  "quote": {
+   "USD": {
+    "total_market_cap": 3290000000000,
+    "total_volume_24h": 148000000000,
+    "altcoin_volume_24h": 71000000000,
+    "altcoin_market_cap": 1408000000000,
+    "total_market_cap_yesterday_percentage_change": 2.14,
+    "total_volume_24h_yesterday_percentage_change": 9.85,
+    "last_updated": "2026-12-07T06:30:00.000Z"
+   }
+  },
+  "last_updated": "2026-12-07T06:30:00.000Z"
+ }
+}

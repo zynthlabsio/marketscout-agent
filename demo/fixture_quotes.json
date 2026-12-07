@@ -1,0 +1,114 @@
+{
+ "status": {
+  "timestamp": "2026-12-07T06:30:00.000Z",
+  "error_code": 0,
+  "error_message": null,
+  "elapsed": 12,
+  "credit_count": 1,
+  "notice": null
+ },
+ "data": {
+  "BTC": {
+   "id": 1000,
+   "name": "Bitcoin",
+   "symbol": "BTC",
+   "slug": "bitcoin",
+   "cmc_rank": 1,
+   "num_market_pairs": 500,
+   "circulating_supply": 19740782.886804625,
+   "total_supply": 19740782.886804625,
+   "max_supply": null,
+   "last_updated": "2026-12-07T06:30:00.000Z",
+   "date_added": "2020-01-01T00:00:00.000Z",
+   "tags": [],
+   "platform": null,
+   "self_reported_circulating_supply": null,
+   "self_reported_market_cap": null,
+   "quote": {
+    "USD": {
+     "price": 97412.55,
+     "volume_24h": 48200000000,
+     "volume_change_24h": 12.4,
+     "percent_change_1h": 0.42,
+     "percent_change_24h": 2.38,
+     "percent_change_7d": 5.91,
+     "percent_change_30d": 4.284,
+     "percent_change_60d": 5.712,
+     "percent_change_90d": 7.378,
+     "market_cap": 1923000000000,
+     "market_cap_dominance": 58.45,
+     "fully_diluted_market_cap": 2019150000000.0,
+     "last_updated": "2026-12-07T06:30:00.000Z"
+    }
+   }
+  },
+  "ETH": {
+   "id": 1001,
+   "name": "Ethereum",
+   "symbol": "ETH",
+   "slug": "ethereum",
+   "cmc_rank": 2,
+   "num_market_pairs": 500,
+   "circulating_supply": 120309299.79753111,
+   "total_supply": 120309299.79753111,
+   "max_supply": null,
+   "last_updated": "2026-12-07T06:30:00.000Z",
+   "date_added": "2020-01-01T00:00:00.000Z",
+   "tags": [],
+   "platform": null,
+   "self_reported_circulating_supply": null,
+   "self_reported_market_cap": null,
+   "quote": {
+    "USD": {
+     "price": 3412.87,
+     "volume_24h": 21400000000,
+     "volume_change_24h": 18.9,
+     "percent_change_1h": 0.61,
+     "percent_change_24h": 3.12,
+     "percent_change_7d": 7.44,
+     "percent_change_30d": 5.6160000000000005,
+     "percent_change_60d": 7.4879999999999995,
+     "percent_change_90d": 9.672,
+     "market_cap": 410600000000,
+     "market_cap_dominance": 12.48,
+     "fully_diluted_market_cap": 431130000000.0,
+     "last_updated": "2026-12-07T06:30:00.000Z"
+    }
+   }
+  },
+  "SOL": {
+   "id": 1003,
+   "name": "Solana",
+   "symbol": "SOL",
+   "slug": "solana",
+   "cmc_rank": 4,
+   "num_market_pairs": 500,
+   "circulating_supply": 544877775.7044225,
+   "total_supply": 544877775.7044225,
+   "max_supply": null,
+   "last_updated": "2026-12-07T06:30:00.000Z",
+   "date_added": "2020-01-01T00:00:00.000Z",
+   "tags": [],
+   "platform": null,
+   "self_reported_circulating_supply": null,
+   "self_reported_market_cap": null,
+   "quote": {
+    "USD": {
+     "price": 214.36,
+     "volume_24h": 4900000000,
+     "volume_change_24h": 34.7,
+     "percent_change_1h": 1.12,
+     "percent_change_24h": 5.84,
+     "percent_change_7d": 11.2,
+     "percent_change_30d": 10.512,
+     "percent_change_60d": 14.016,
+     "percent_change_90d": 18.104,
+     "market_cap": 116800000000,
+     "market_cap_dominance": 3.55,
+     "fully_diluted_market_cap": 122640000000.0,
+     "last_updated": "2026-12-07T06:30:00.000Z"
+    }
+   }
+  }
+ }
+}

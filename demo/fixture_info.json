@@ -1,0 +1,104 @@
+{
+ "status": {
+  "timestamp": "2026-12-07T06:30:00.000Z",
+  "error_code": 0,
+  "error_message": null,
+  "elapsed": 12,
+  "credit_count": 1,
+  "notice": null
+ },
+ "data": {
+  "BTC": {
+   "id": 1,
+   "name": "Bitcoin",
+   "symbol": "BTC",
+   "category": "coin",
+   "description": "Bitcoin (BTC) is a cryptocurrency launched in 2010. Users are able to generate BTC through the process of mining.",
+   "slug": "bitcoin",
+   "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1.png",
+   "date_added": "2010-07-13T00:00:00.000Z",
+   "tags": [
+    "mineable",
+    "pow",
+    "sha-256",
+    "store-of-value"
+   ],
+   "platform": null,
+   "urls": {
+    "website": [
+     "https://bitcoin.org/"
+    ],
+    "twitter": [
+     "https://twitter.com/bitcoin"
+    ],
+    "source_code": [
+     "https://github.com/bitcoin/bitcoin"
+    ],
+    "explorer": [
+     "https://blockchair.com/bitcoin/"
+    ]
+   }
+  },
+  "ETH": {
+   "id": 1027,
+   "name": "Ethereum",
+   "symbol": "ETH",
+   "category": "coin",
+   "description": "Ethereum (ETH) is a cryptocurrency launched in 2015. It is a decentralised platform that runs smart contracts.",
+   "slug": "ethereum",
+   "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+   "date_added": "2015-08-07T00:00:00.000Z",
+   "tags": [
+    "pos",
+    "smart-contracts",
+    "layer-1"
+   ],
+   "platform": null,
+   "urls": {
+    "website": [
+     "https://ethereum.org/"
+    ],
+    "twitter": [
+     "https://twitter.com/ethereum"
+    ],
+    "source_code": [
+     "https://github.com/ethereum"
+    ],
+    "explorer": [
+     "https://etherscan.io/"
+    ]
+   }
+  },
+  "SOL": {
+   "id": 5426,
+   "name": "Solana",
+   "symbol": "SOL",
+   "category": "coin",
+   "description": "Solana (SOL) is a cryptocurrency launched in 2020. A high-performance blockchain supporting fast, low-cost transactions.",
+   "slug": "solana",
+   "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png",
+   "date_added": "2020-04-10T00:00:00.000Z",
+   "tags": [
+    "pos",
+    "smart-contracts",
+    "layer-1",
+    "solana-ecosystem"
+   ],
+   "platform": null,
+   "urls": {
+    "website": [
+     "https://solana.com/"
+    ],
+    "twitter": [
+     "https://twitter.com/solana"
+    ],
+    "source_code": [
+     "https://github.com/solana-labs"
+    ],
+    "explorer": [
+     "https://explorer.solana.com/"
+    ]
+   }
+  }
+ }
+}

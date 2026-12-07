@@ -1,0 +1,41 @@
+[
+  {
+    "type": "big_move",
+    "symbol": "PEPE",
+    "percent_change_24h": 16.85,
+    "volume_24h": 980000000.0
+  },
+  {
+    "type": "big_move",
+    "symbol": "LINK",
+    "percent_change_24h": 12.64,
+    "volume_24h": 890000000.0
+  },
+  {
+    "type": "big_move",
+    "symbol": "FIL",
+    "percent_change_24h": 11.05,
+    "volume_24h": 41000000.0
+  },
+  {
+    "type": "volume_surge",
+    "symbol": "NEAR",
+    "volume_change_24h": 182.4,
+    "percent_change_24h": -1.24,
+    "confirmed": false
+  },
+  {
+    "type": "volume_surge",
+    "symbol": "LINK",
+    "volume_change_24h": 96.5,
+    "percent_change_24h": 12.64,
+    "confirmed": true
+  },
+  {
+    "type": "volume_surge",
+    "symbol": "PEPE",
+    "volume_change_24h": 64.8,
+    "percent_change_24h": 16.85,
+    "confirmed": true
+  }
+]
