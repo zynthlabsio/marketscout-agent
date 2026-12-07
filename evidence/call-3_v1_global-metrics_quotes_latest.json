@@ -1,0 +1,73 @@
+{
+  "data": {
+    "quote": {
+      "USD": {
+        "total_market_cap": 1748554105282.4963,
+        "total_volume_24h": 90117608877.44,
+        "total_volume_24h_reported": 580941376778.98,
+        "altcoin_volume_24h": 44891362228.61453,
+        "altcoin_volume_24h_reported": 319438241323.6186,
+        "altcoin_market_cap": 780187635818.8993,
+        "defi_volume_24h": 9758353540.10717,
+        "defi_market_cap": 54454304454.4073,
+        "defi_volume_24h_reported": 114160361602.19472,
+        "defi_24h_percentage_change": -34.4202970468,
+        "stablecoin_volume_24h": 89185518305.7648,
+        "stablecoin_volume_24h_reported": 560780799069.7224,
+        "stablecoin_market_cap": 264460669601.26556,
+        "stablecoin_24h_percentage_change": -35.065230112,
+        "derivatives_volume_24h": 775606449216.7445,
+        "derivatives_volume_24h_reported": 817053709816.2789,
+        "derivatives_24h_percentage_change": -22.5334327501,
+        "total_market_cap_yesterday": 1632250193290.4148,
+        "total_volume_24h_yesterday": 138882704146.14,
+        "total_market_cap_yesterday_percentage_change": 7.12537284,
+        "total_volume_24h_yesterday_percentage_change": -35.11243216,
+        "last_updated": "2026-12-07T07:31:59.999Z"
+      }
+    },
+    "btc_dominance": 55.380984010623,
+    "eth_dominance": 10.415742434187,
+    "active_cryptocurrencies": 7762,
+    "total_cryptocurrencies": 40339,
+    "active_market_pairs": 105191,
+    "active_exchanges": 989,
+    "total_exchanges": 13521,
+    "last_updated": "2026-12-07T07:31:59.999Z",
+    "eth_dominance_yesterday": 10.43164925,
+    "btc_dominance_yesterday": 53.97954218,
+    "eth_dominance_24h_percentage_change": -0.015906815813,
+    "btc_dominance_24h_percentage_change": 1.401441830623,
+    "defi_volume_24h": 9758353540.10717,
+    "defi_volume_24h_reported": 114160361602.19472,
+    "defi_market_cap": 54454304454.4073,
+    "defi_24h_percentage_change": -34.420297046767,
+    "stablecoin_volume_24h": 89185518305.7648,
+    "stablecoin_volume_24h_reported": 560780799069.7224,
+    "stablecoin_market_cap": 264460669601.26556,
+    "stablecoin_24h_percentage_change": -35.065230112001,
+    "derivatives_volume_24h": 775606449216.7445,
+    "derivatives_volume_24h_reported": 817053709816.2789,
+    "derivatives_24h_percentage_change": -22.533432750131,
+    "total_crypto_dex_currencies": 67742955,
+    "today_incremental_crypto_number": 0,
+    "past_24h_incremental_crypto_number": 61520,
+    "past_7d_incremental_crypto_number": 446422,
+    "past_30d_incremental_crypto_number": 1969453,
+    "today_change_percent": 3.5428051e-05,
+    "tracked_yearly_number": {
+      "maxIncrementalNumber": 7681147,
+      "minIncrementalNumber": 24,
+      "maxIncrementalDate": "2026-03-19T00:00:00.000Z",
+      "minIncrementalDate": "2026-12-07T00:00:00.000Z"
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-07T07:33:02.521Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1,
+    "notice": null
+  }
+}

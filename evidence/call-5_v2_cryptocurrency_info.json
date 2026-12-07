@@ -1,0 +1,2743 @@
+{
+  "data": {
+    "BTC": [
+      {
+        "id": 1,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "category": "coin",
+        "description": "Bitcoin (BTC) is a cryptocurrency launched in 2010. Users are able to generate BTC through the process of mining. Bitcoin has a current supply of 20,119,925. The last known price of Bitcoin is 48,181.09647923 USD and is up 10.46 over the last 24 hours. It is currently trading on 12807 active market(s) with $45,189,776,499.06 traded over the last 24 hours. More information can be found at https://bitcoin.org/.",
+        "slug": "bitcoin",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1.png",
+        "subreddit": "bitcoin",
+        "notice": "",
+        "tags": [
+          "mineable",
+          "pow",
+          "sha-256",
+          "store-of-value",
+          "state-channel",
+          "coinbase-ventures-portfolio",
+          "three-arrows-capital-portfolio",
+          "polychain-capital-portfolio",
+          "binance-labs-portfolio",
+          "blockchain-capital-portfolio",
+          "boostvc-portfolio",
+          "cms-holdings-portfolio",
+          "dcg-portfolio",
+          "dragonfly-capital-portfolio",
+          "electric-capital-portfolio",
+          "fabric-ventures-portfolio",
+          "framework-ventures-portfolio",
+          "galaxy-digital-portfolio",
+          "huobi-capital-portfolio",
+          "alameda-research-portfolio",
+          "a16z-portfolio",
+          "1confirmation-portfolio",
+          "winklevoss-capital-portfolio",
+          "usv-portfolio",
+          "placeholder-ventures-portfolio",
+          "pantera-capital-portfolio",
+          "multicoin-capital-portfolio",
+          "paradigm-portfolio",
+          "bitcoin-ecosystem",
+          "layer-1",
+          "ftx-bankruptcy-estate",
+          "2017-2018-alt-season",
+          "us-strategic-crypto-reserve",
+          "binance-ecosystem",
+          "binance-listing",
+          "sec-cftc-token-taxonomy",
+          "sec-cftc-digital-commodities"
+        ],
+        "tag-names": [
+          "Mineable",
+          "PoW",
+          "SHA-256",
+          "Store Of Value",
+          "State Channel",
+          "Coinbase Ventures Portfolio",
+          "Three Arrows Capital Portfolio",
+          "Polychain Capital Portfolio",
+          "YZi Labs Portfolio",
+          "Blockchain Capital Portfolio",
+          "BoostVC Portfolio",
+          "CMS Holdings Portfolio",
+          "DCG Portfolio",
+          "DragonFly Capital Portfolio",
+          "Electric Capital Portfolio",
+          "Fabric Ventures Portfolio",
+          "Framework Ventures Portfolio",
+          "Galaxy Digital Portfolio",
+          "Huobi Capital Portfolio",
+          "Alameda Research Portfolio",
+          "a16z Portfolio",
+          "1Confirmation Portfolio",
+          "Winklevoss Capital Portfolio",
+          "USV Portfolio",
+          "Placeholder Ventures Portfolio",
+          "Pantera Capital Portfolio",
+          "Multicoin Capital Portfolio",
+          "Paradigm Portfolio",
+          "Bitcoin Ecosystem",
+          "Layer 1",
+          "FTX Bankruptcy Estate ",
+          "2017/18 Alt season",
+          "US Strategic Crypto Reserve",
+          "Binance Ecosystem",
+          "Binance Listing",
+          "SEC/CFTC Token Taxonomy",
+          "SEC/CFTC Digital Commodities"
+        ],
+        "tag-groups": [
+          "OTHERS",
+          "ALGORITHM",
+          "ALGORITHM",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://bitcoin.org/"
+          ],
+          "twitter": [],
+          "message_board": [
+            "https://bitcointalk.org"
+          ],
+          "chat": [],
+          "facebook": [],
+          "explorer": [
+            "https://blockchain.info/",
+            "https://live.blockcypher.com/btc/",
+            "https://blockchair.com/bitcoin",
+            "https://explorer.viabtc.com/btc",
+            "https://www.okx.com/web3/explorer/btc"
+          ],
+          "reddit": [
+            "https://reddit.com/r/bitcoin"
+          ],
+          "technical_doc": [
+            "https://bitcoin.org/bitcoin.pdf"
+          ],
+          "source_code": [
+            "https://github.com/bitcoin/bitcoin"
+          ],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1",
+          "name": "Bitcoin",
+          "symbol": "BTC",
+          "slug": "bitcoin"
+        },
+        "date_added": "2010-07-13T00:00:00.000Z",
+        "twitter_username": "",
+        "is_hidden": 0,
+        "date_launched": "2010-07-13T00:00:00.000Z",
+        "infinite_supply": false
+      },
+      {
+        "id": 38552,
+        "name": "Bitcoin Base",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bitcoin Base (BTC) is a cryptocurrency launched in 2025and operates on the Base platform. Bitcoin Base has a current supply of 21,000,000 with 20,911,183 in circulation. The last known price of Bitcoin Base is 0.00084915 USD and is up 3.09 over the last 24 hours. It is currently trading on 1 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://baseoff.xyz.",
+        "slug": "bitcoin-base",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/38552.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "base-ecosystem"
+        ],
+        "tag-names": [
+          "Base Ecosystem"
+        ],
+        "tag-groups": [
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://baseoff.xyz"
+          ],
+          "twitter": [
+            "https://twitter.com/bitcoin_base1"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/bitcoinbaseoff"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://basescan.org/token/0xfaf1c31f6855e91b1a905761c81a79e4966e4709"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "27716",
+          "name": "Base",
+          "symbol": "-",
+          "slug": "base",
+          "token_address": "0xFaF1C31F6855E91B1a905761C81A79e4966e4709"
+        },
+        "date_added": "2025-10-02T08:10:36.000Z",
+        "twitter_username": "bitcoin_base1",
+        "is_hidden": 0,
+        "date_launched": "2025-09-29T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0xFaF1C31F6855E91B1a905761C81A79e4966e4709",
+            "platform": {
+              "name": "Base",
+              "coin": {
+                "id": "27716",
+                "name": "Base",
+                "symbol": "-",
+                "slug": "base"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_market_cap": 17832.20868470797,
+        "infinite_supply": false
+      },
+      {
+        "id": 38133,
+        "name": "Bitcoin AI",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bitcoin AI (BTC) is a cryptocurrency launched in 2025and operates on the BNB Smart Chain (BEP20) platform. Bitcoin AI has a current supply of 21,000,000 with 20,982,018 in circulation. The last known price of Bitcoin AI is 0.00066839 USD and is up 13.68 over the last 24 hours. It is currently trading on 1 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://btctokenoff.xyz.",
+        "slug": "bitcoin-ai",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/38133.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes",
+          "bnb-chain-ecosystem"
+        ],
+        "tag-names": [
+          "Memes",
+          "BNB Chain Ecosystem"
+        ],
+        "tag-groups": [
+          "INDUSTRY",
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://btctokenoff.xyz"
+          ],
+          "twitter": [
+            "https://twitter.com/Bitcoin_ai_off"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/bitcoinaitoken1"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://bscscan.com/token/0xf22aac87E08d7FC60aA89eb21110ddfE59c20854"
+          ],
+          "reddit": [],
+          "technical_doc": [
+            "https://bitcoin-ai.gitbook.io/bitcoin-ai-docs"
+          ],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0xf22aac87E08d7FC60aA89eb21110ddfE59c20854"
+        },
+        "date_added": "2025-08-19T09:38:10.000Z",
+        "twitter_username": "Bitcoin_ai_off",
+        "is_hidden": 0,
+        "date_launched": "2025-08-17T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0xf22aac87E08d7FC60aA89eb21110ddfE59c20854",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_tags": [
+          "DeFi",
+          "Memes",
+          "Binance Chain",
+          "BNB Chain Ecosystem",
+          "AI Memes"
+        ],
+        "self_reported_market_cap": 14036.222550325348,
+        "infinite_supply": false
+      },
+      {
+        "id": 38692,
+        "name": "Bitcoin Second Chance",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bitcoin Second Chance (BTC) is a cryptocurrency launched in 2025and operates on the BNB Smart Chain (BEP20) platform. Bitcoin Second Chance has a current supply of 21,000,000 with 20,997,243 in circulation. The last known price of Bitcoin Second Chance is 0.00056721 USD and is up 3.83 over the last 24 hours. It is currently trading on 1 active market(s) with $31.26 traded over the last 24 hours. More information can be found at https://tokensecondchance.xyz/.",
+        "slug": "bitcoin-second-chance",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/38692.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes",
+          "bnb-chain-ecosystem"
+        ],
+        "tag-names": [
+          "Memes",
+          "BNB Chain Ecosystem"
+        ],
+        "tag-groups": [
+          "INDUSTRY",
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://tokensecondchance.xyz/"
+          ],
+          "twitter": [
+            "https://twitter.com/bitcoin_second"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/bitcoinsecondchance1"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://bscscan.com/token/0x0afcb0065362ec8bc94902479b9d37e3fa49eda6"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0x0afcb0065362ec8bc94902479b9d37e3fa49eda6"
+        },
+        "date_added": "2025-10-15T09:54:01.000Z",
+        "twitter_username": "bitcoin_second",
+        "is_hidden": 0,
+        "date_launched": "2025-10-12T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x0afcb0065362ec8bc94902479b9d37e3fa49eda6",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_market_cap": 11911.436219121852,
+        "infinite_supply": false
+      },
+      {
+        "id": 42691,
+        "name": "Big Titty Coin",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Big Titty Coin (BTC) is a cryptocurrency launched in 2026and operates on the Robinhood Chain platform. Big Titty Coin has a current supply of 1,000,000,000. The last known price of Big Titty Coin is 0.00000244 USD and is up 2.25 over the last 24 hours. It is currently trading on 2 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://bigtittycoinrh.com.",
+        "slug": "big-titty-coin",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42691.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes",
+          "robinhood-ecosystem",
+          "robinhood-memes"
+        ],
+        "tag-names": [
+          "Memes",
+          "Robinhood Ecosystem",
+          "Robinhood Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY",
+          "CATEGORY",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://bigtittycoinrh.com"
+          ],
+          "twitter": [
+            "https://twitter.com/BigTittyCoinRH"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/BigTittyCoinRH"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://robinhoodchain.blockscout.com/token/0xa5b562d13486735d2a96d6b230489b1f33731440",
+            "https://robin.etherscan.io/token/0xa5b562d13486735d2a96d6b230489b1f33731440"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": [
+            "https://x.com/BigTittyCoinRH"
+          ]
+        },
+        "platform": {
+          "id": "40670",
+          "name": "Robinhood",
+          "symbol": "-",
+          "slug": "robinhood-placeholder",
+          "token_address": "0xA5B562D13486735D2a96D6B230489B1F33731440"
+        },
+        "date_added": "2026-10-28T09:35:00.000Z",
+        "twitter_username": "BigTittyCoinRH",
+        "is_hidden": 0,
+        "date_launched": "2026-10-25T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0xA5B562D13486735D2a96D6B230489B1F33731440",
+            "platform": {
+              "name": "Robinhood Chain",
+              "coin": {
+                "id": "40670",
+                "name": "Robinhood",
+                "symbol": "-",
+                "slug": "robinhood-placeholder"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 1000000000,
+        "self_reported_tags": [
+          "Memes",
+          "Token",
+          "Robinhood Memes"
+        ],
+        "self_reported_market_cap": 2443.7782783821617,
+        "infinite_supply": false
+      },
+      {
+        "id": 38650,
+        "name": "Bitcoin Inu (tokeninu.xyz)",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bitcoin Inu (tokeninu.xyz) (BTC) is a cryptocurrency launched in 2025and operates on the BNB Smart Chain (BEP20) platform. Bitcoin Inu (tokeninu.xyz) has a current supply of 21,000,000 with 0 in circulation. The last known price of Bitcoin Inu (tokeninu.xyz) is 0.00010205 USD and is up 9.84 over the last 24 hours. It is currently trading on 1 active market(s) with $59.38 traded over the last 24 hours. More information can be found at https://tokeninu.xyz.",
+        "slug": "bitcoin-inu-tokeninu-xyz",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/38650.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes",
+          "bnb-chain-ecosystem"
+        ],
+        "tag-names": [
+          "Memes",
+          "BNB Chain Ecosystem"
+        ],
+        "tag-groups": [
+          "INDUSTRY",
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://tokeninu.xyz"
+          ],
+          "twitter": [
+            "https://twitter.com/Bitcoin_inu_off"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/bitcoininuoff"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://bscscan.com/token/0xe993278fF97C505098dEC831Afb9f4afF2526698"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0xe993278fF97C505098dEC831Afb9f4afF2526698"
+        },
+        "date_added": "2025-10-10T06:57:15.000Z",
+        "twitter_username": "Bitcoin_inu_off",
+        "is_hidden": 0,
+        "date_launched": "2025-10-06T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0xe993278fF97C505098dEC831Afb9f4afF2526698",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_tags": [
+          "Memes"
+        ],
+        "self_reported_market_cap": 2143.0729093228997,
+        "infinite_supply": false
+      },
+      {
+        "id": 39579,
+        "name": "Bitcoin Gold AI",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bitcoin Gold AI (BTC) is a cryptocurrency launched in 2026and operates on the BNB Smart Chain (BEP20) platform. Bitcoin Gold AI has a current supply of 21,000,000 with 0 in circulation. The last known price of Bitcoin Gold AI is 0.00010076 USD and is down -26.65 over the last 24 hours. It is currently trading on 2 active market(s) with $28.42 traded over the last 24 hours. More information can be found at https://tokenoffglold.xyz.",
+        "slug": "bitcoin-gold-ai",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39579.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "bnb-chain-ecosystem"
+        ],
+        "tag-names": [
+          "BNB Chain Ecosystem"
+        ],
+        "tag-groups": [
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://tokenoffglold.xyz"
+          ],
+          "twitter": [
+            "https://twitter.com/Bitcoingold_AI"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/bitcoingoldai"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://bscscan.com/token/0x4b5ae1fb0d931cfa5cdd697da8548e4530157ad4"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0x4b5ae1fb0d931cfa5cdd697da8548e4530157ad4"
+        },
+        "date_added": "2026-02-13T06:38:53.000Z",
+        "twitter_username": "Bitcoingold_AI",
+        "is_hidden": 0,
+        "date_launched": "2026-02-08T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x4b5ae1fb0d931cfa5cdd697da8548e4530157ad4",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_market_cap": 2115.899900537611,
+        "infinite_supply": false
+      },
+      {
+        "id": 38601,
+        "name": "Bitcoin X (tokenxoff.xyz)",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bitcoin X (tokenxoff.xyz) (BTC) is a cryptocurrency launched in 2025and operates on the BNB Smart Chain (BEP20) platform. Bitcoin X (tokenxoff.xyz) has a current supply of 21,000,000 with 0 in circulation. The last known price of Bitcoin X (tokenxoff.xyz) is 0.00007683 USD and is up 7.29 over the last 24 hours. It is currently trading on 1 active market(s) with $20.02 traded over the last 24 hours. More information can be found at https://tokenxoff.xyz.",
+        "slug": "bitcoin-x-tokenxoff-xyz",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/38601.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "bnb-chain-ecosystem"
+        ],
+        "tag-names": [
+          "BNB Chain Ecosystem"
+        ],
+        "tag-groups": [
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://tokenxoff.xyz"
+          ],
+          "twitter": [
+            "https://twitter.com/BitcoinX_off"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/bitcoinxoff"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://bscscan.com/token/0x5c1b89F02CDae86EDe019d6b2AE071E456f4f804"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0x5c1b89F02CDae86EDe019d6b2AE071E456f4f804"
+        },
+        "date_added": "2025-10-07T07:49:31.000Z",
+        "twitter_username": "BitcoinX_off",
+        "is_hidden": 0,
+        "date_launched": "2025-10-04T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x5c1b89F02CDae86EDe019d6b2AE071E456f4f804",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_market_cap": 1613.5339945891537,
+        "infinite_supply": false
+      },
+      {
+        "id": 39556,
+        "name": "Bridged BTC (NEAR Intents)",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bridged BTC (NEAR Intents) (BTC) is a cryptocurrency and operates on the Near platform. Bridged BTC (NEAR Intents) has a current supply of 61 with 0 in circulation. The last known price of Bridged BTC (NEAR Intents) is 51,650.74281264 USD and is up 12.25 over the last 24 hours. It is currently trading on 15 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://explorer.near-intents.org/.",
+        "slug": "bridged-btc-near-intents",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39556.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "defi",
+          "near-protocol-ecosystem",
+          "rehypothecated-crypto"
+        ],
+        "tag-names": [
+          "DeFi",
+          "Near Protocol Ecosystem",
+          "Rehypothecated Crypto"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://explorer.near-intents.org/"
+          ],
+          "twitter": [],
+          "message_board": [],
+          "chat": [],
+          "facebook": [],
+          "explorer": [
+            "https://nearblocks.io/token/btc.omft.near"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "6535",
+          "name": "NEAR Protocol",
+          "symbol": "NEAR",
+          "slug": "near-protocol",
+          "token_address": "btc.omft.near"
+        },
+        "date_added": "2026-02-09T14:51:15.000Z",
+        "twitter_username": "",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "btc.omft.near",
+            "platform": {
+              "name": "Near",
+              "coin": {
+                "id": "6535",
+                "name": "NEAR Protocol",
+                "symbol": "NEAR",
+                "slug": "near-protocol"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 30938,
+        "name": "Satoshi Pumpomoto",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Satoshi Pumpomoto (BTC) is a cryptocurrency launched in 2024and operates on the Solana platform. Satoshi Pumpomoto has a current supply of 21,000,000 with 0 in circulation. The last known price of Satoshi Pumpomoto is 0.00021094 USD and is up 0.00 over the last 24 hours. More information can be found at https://pumpomoto.com/.",
+        "slug": "satoshi-pumpomoto",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/30938.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": null,
+        "tag-names": null,
+        "tag-groups": null,
+        "urls": {
+          "website": [
+            "https://pumpomoto.com/"
+          ],
+          "twitter": [
+            "https://twitter.com/pumpomoto"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/pumpomoto"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://solscan.io/token/6AGNtEgBE2jph1bWFdyaqsXJ762emaP9RE17kKxEsfiV"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "5426",
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "token_address": "6AGNtEgBE2jph1bWFdyaqsXJ762emaP9RE17kKxEsfiV"
+        },
+        "date_added": "2024-04-26T06:54:08.000Z",
+        "twitter_username": "pumpomoto",
+        "is_hidden": 0,
+        "date_launched": "2024-04-24T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "6AGNtEgBE2jph1bWFdyaqsXJ762emaP9RE17kKxEsfiV",
+            "platform": {
+              "name": "Solana",
+              "coin": {
+                "id": "5426",
+                "name": "Solana",
+                "symbol": "SOL",
+                "slug": "solana"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 21000000,
+        "self_reported_tags": [
+          "Memes"
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 31469,
+        "name": "Boost Trump Campaign",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Boost Trump Campaign (BTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Boost Trump Campaign has a current supply of 420,690,000,000 with 0 in circulation. The last known price of Boost Trump Campaign is 0.00000005 USD and is up 0.00 over the last 24 hours. More information can be found at https://boosttrumpcampaign.com/.",
+        "slug": "boost-trump-campaign",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/31469.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": null,
+        "tag-names": null,
+        "tag-groups": null,
+        "urls": {
+          "website": [
+            "https://boosttrumpcampaign.com/"
+          ],
+          "twitter": [
+            "https://twitter.com/TrumpBTCoin"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/btctrumpcoin"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x300e0d87f8c95d90cfe4b809baa3a6c90e83b850"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x300e0d87f8c95d90cfe4b809baa3a6c90e83b850"
+        },
+        "date_added": "2024-05-27T11:52:59.000Z",
+        "twitter_username": "TrumpBTCoin",
+        "is_hidden": 0,
+        "date_launched": "2024-05-25T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x300e0d87f8c95d90cfe4b809baa3a6c90e83b850",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 420690000000,
+        "self_reported_tags": [
+          "Political Memes"
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 31652,
+        "name": "batcat",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "batcat (BTC) is a cryptocurrency launched in 2024and operates on the Solana platform. batcat has a current supply of 1,000,000,000 with 0 in circulation. The last known price of batcat is 0.00001063 USD and is up 0.00 over the last 24 hours. More information can be found at https://www.batcat.lol/.",
+        "slug": "batcat",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/31652.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes",
+          "solana-ecosystem"
+        ],
+        "tag-names": [
+          "Memes",
+          "Solana Ecosystem"
+        ],
+        "tag-groups": [
+          "INDUSTRY",
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://www.batcat.lol/"
+          ],
+          "twitter": [
+            "https://twitter.com/BatCatonsolana"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/TheBatCatPortal"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://solscan.io/token/EtBc6gkCvsB9c6f5wSbwG8wPjRqXMB5euptK6bqG1R4X"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "5426",
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "token_address": "EtBc6gkCvsB9c6f5wSbwG8wPjRqXMB5euptK6bqG1R4X"
+        },
+        "date_added": "2024-06-06T09:25:57.000Z",
+        "twitter_username": "BatCatonsolana",
+        "is_hidden": 0,
+        "date_launched": "2024-03-27T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "EtBc6gkCvsB9c6f5wSbwG8wPjRqXMB5euptK6bqG1R4X",
+            "platform": {
+              "name": "Solana",
+              "coin": {
+                "id": "5426",
+                "name": "Solana",
+                "symbol": "SOL",
+                "slug": "solana"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 999939377,
+        "infinite_supply": false
+      },
+      {
+        "id": 32295,
+        "name": "Bullish Trump Coin",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "Bullish Trump Coin (BTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Bullish Trump Coin has a current supply of 420,690,000,000 with 0 in circulation. The last known price of Bullish Trump Coin is 0.00000003 USD and is up 0.00 over the last 24 hours. More information can be found at https://bullishtrumpcoin.io/.",
+        "slug": "bullish-trump-coin",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/32295.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes",
+          "political-memes"
+        ],
+        "tag-names": [
+          "Memes",
+          "Political Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://bullishtrumpcoin.io/"
+          ],
+          "twitter": [
+            "https://twitter.com/bullishtrumpERC"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/BullishTrumpCoinERC20"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x43fd9de06bb69ad771556e171f960a91c42d2955"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x43FD9De06bb69aD771556E171f960A91c42D2955"
+        },
+        "date_added": "2024-07-19T09:39:13.000Z",
+        "twitter_username": "bullishtrumpERC",
+        "is_hidden": 0,
+        "date_launched": "2024-07-17T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x43FD9De06bb69aD771556E171f960A91c42D2955",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 420690000000,
+        "infinite_supply": false
+      },
+      {
+        "id": 34316,
+        "name": "HarryPotterTrumpSonic100Inu",
+        "symbol": "BTC",
+        "category": "token",
+        "description": "HarryPotterTrumpSonic100Inu (BTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. HarryPotterTrumpSonic100Inu has a current supply of 1,000,420,069 with 0 in circulation. The last known price of HarryPotterTrumpSonic100Inu is 0.00000924 USD and is up 0.00 over the last 24 hours. More information can be found at https://hpts100i.com/.",
+        "slug": "harrypottertrumpsonic100inu",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/34316.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes"
+        ],
+        "tag-names": [
+          "Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY"
+        ],
+        "urls": {
+          "website": [
+            "https://hpts100i.com/"
+          ],
+          "twitter": [
+            "https://twitter.com/realhpts100i"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/hpts100inu"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x7099ab9e42fa7327a6b15e0a0c120c3e50d11bec"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x7099aB9E42Fa7327a6b15E0a0c120c3e50d11BeC"
+        },
+        "date_added": "2024-11-29T10:04:10.000Z",
+        "twitter_username": "realhpts100i",
+        "is_hidden": 0,
+        "date_launched": "2024-11-27T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x7099aB9E42Fa7327a6b15E0a0c120c3e50d11BeC",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 1000420069,
+        "infinite_supply": false
+      }
+    ],
+    "ETH": [
+      {
+        "id": 1027,
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "category": "coin",
+        "description": "Ethereum (ETH) is a cryptocurrency . Ethereum has a current supply of 122,282,198.38264152. The last known price of Ethereum is 1,490.39808911 USD and is up 7.36 over the last 24 hours. It is currently trading on 14564 active market(s) with $15,141,288,955.86 traded over the last 24 hours. More information can be found at https://www.ethereum.org/.",
+        "slug": "ethereum",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "subreddit": "ethereum",
+        "notice": "",
+        "tags": [
+          "pos",
+          "smart-contracts",
+          "ethereum-ecosystem",
+          "coinbase-ventures-portfolio",
+          "three-arrows-capital-portfolio",
+          "polychain-capital-portfolio",
+          "binance-labs-portfolio",
+          "blockchain-capital-portfolio",
+          "boostvc-portfolio",
+          "cms-holdings-portfolio",
+          "dcg-portfolio",
+          "dragonfly-capital-portfolio",
+          "electric-capital-portfolio",
+          "fabric-ventures-portfolio",
+          "framework-ventures-portfolio",
+          "hashkey-capital-portfolio",
+          "kenetic-capital-portfolio",
+          "huobi-capital-portfolio",
+          "alameda-research-portfolio",
+          "a16z-portfolio",
+          "1confirmation-portfolio",
+          "winklevoss-capital-portfolio",
+          "usv-portfolio",
+          "placeholder-ventures-portfolio",
+          "pantera-capital-portfolio",
+          "multicoin-capital-portfolio",
+          "paradigm-portfolio",
+          "ethereum-pow-ecosystem",
+          "layer-1",
+          "ftx-bankruptcy-estate",
+          "sora-ecosystem",
+          "rsk-rbtc-ecosystem",
+          "world-liberty-financial-portfolio",
+          "us-strategic-crypto-reserve",
+          "binance-ecosystem",
+          "binance-listing",
+          "abstract-chain-ecosystem",
+          "unichain-ecosystem",
+          "soneium-ecosystem",
+          "sophon-ecosystem",
+          "sec-cftc-token-taxonomy",
+          "sec-cftc-digital-commodities",
+          "anubis-ecosystem",
+          "robinhood-ecosystem"
+        ],
+        "tag-names": [
+          "PoS",
+          "Smart Contracts",
+          "Ethereum Ecosystem",
+          "Coinbase Ventures Portfolio",
+          "Three Arrows Capital Portfolio",
+          "Polychain Capital Portfolio",
+          "YZi Labs Portfolio",
+          "Blockchain Capital Portfolio",
+          "BoostVC Portfolio",
+          "CMS Holdings Portfolio",
+          "DCG Portfolio",
+          "DragonFly Capital Portfolio",
+          "Electric Capital Portfolio",
+          "Fabric Ventures Portfolio",
+          "Framework Ventures Portfolio",
+          "Hashkey Capital Portfolio",
+          "Kenetic Capital Portfolio",
+          "Huobi Capital Portfolio",
+          "Alameda Research Portfolio",
+          "a16z Portfolio",
+          "1Confirmation Portfolio",
+          "Winklevoss Capital Portfolio",
+          "USV Portfolio",
+          "Placeholder Ventures Portfolio",
+          "Pantera Capital Portfolio",
+          "Multicoin Capital Portfolio",
+          "Paradigm Portfolio",
+          "Ethereum PoW Ecosystem",
+          "Layer 1",
+          "FTX Bankruptcy Estate ",
+          "Sora Ecosystem",
+          "RSK RBTC Ecosystem",
+          "World Liberty Financial Portfolio",
+          "US Strategic Crypto Reserve",
+          "Binance Ecosystem",
+          "Binance Listing",
+          "Abstract Chain Ecosystem",
+          "Unichain Ecosystem",
+          "Soneium Ecosystem",
+          "Sophon Ecosystem",
+          "SEC/CFTC Token Taxonomy",
+          "SEC/CFTC Digital Commodities",
+          "Anubis Ecosystem",
+          "Robinhood Ecosystem"
+        ],
+        "tag-groups": [
+          "ALGORITHM",
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY",
+          "CATEGORY",
+          "PLATFORM",
+          "PLATFORM",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "CATEGORY",
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://www.ethereum.org/",
+            "https://en.wikipedia.org/wiki/Ethereum"
+          ],
+          "twitter": [
+            "https://twitter.com/ethereum"
+          ],
+          "message_board": [
+            "https://forum.ethereum.org/",
+            "https://ethresear.ch/"
+          ],
+          "chat": [
+            "https://gitter.im/orgs/ethereum/rooms"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/",
+            "https://solscan.io/token/2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+            "https://bscscan.com/token/0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "https://www.okx.com/web3/explorer/eth"
+          ],
+          "reddit": [
+            "https://reddit.com/r/ethereum"
+          ],
+          "technical_doc": [
+            "https://ethereum.org/en/whitepaper/"
+          ],
+          "source_code": [
+            "https://github.com/ethereum/go-ethereum"
+          ],
+          "announcement": [
+            "https://bitcointalk.org/index.php?topic=428589.0"
+          ]
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        "date_added": "2015-08-07T00:00:00.000Z",
+        "twitter_username": "ethereum",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          },
+          {
+            "contract_address": "0x64ff637fb478863b7468bc97d30a5bf3a428a1fd",
+            "platform": {
+              "name": "HECO",
+              "coin": {
+                "id": "2502",
+                "name": "Huobi Token",
+                "symbol": "HT",
+                "slug": "htx-token"
+              }
+            }
+          },
+          {
+            "contract_address": "0xf20d962a6c8f70c731bd838a3a388d7d48fa6e15",
+            "platform": {
+              "name": "Avalanche C-Chain",
+              "coin": {
+                "id": "5805",
+                "name": "Avalanche",
+                "symbol": "AVAX",
+                "slug": "avalanche"
+              }
+            }
+          },
+          {
+            "contract_address": "0x2eaa73bd0db20c64f53febea7b5f5e5bccc7fb8b",
+            "platform": {
+              "name": "Viction",
+              "coin": {
+                "id": "2570",
+                "name": "Viction",
+                "symbol": "VIC",
+                "slug": "viction"
+              }
+            }
+          },
+          {
+            "contract_address": "0x0200070000000000000000000000000000000000000000000000000000000000",
+            "platform": {
+              "name": "Sora",
+              "coin": {
+                "id": "5802",
+                "name": "SORA",
+                "symbol": "XOR",
+                "slug": "sora"
+              }
+            }
+          },
+          {
+            "contract_address": "0x1D931Bf8656d795E50eF6D639562C5bD8Ac2B78f",
+            "platform": {
+              "name": "RSK RBTC",
+              "coin": {
+                "id": "3626",
+                "name": "Bitcoin on Rootstock",
+                "symbol": "rBTC",
+                "slug": "rsk-smart-bitcoin"
+              }
+            }
+          },
+          {
+            "contract_address": "0x85219708c49aa701871ad330a94ea0f41dff24ca",
+            "platform": {
+              "name": "Velas",
+              "coin": {
+                "id": "4747",
+                "name": "Velas",
+                "symbol": "VLX",
+                "slug": "velas"
+              }
+            }
+          },
+          {
+            "contract_address": "0x34d21b1e550d73cee41151c77f3c73359527a396",
+            "platform": {
+              "name": "KAIA",
+              "coin": {
+                "id": "32880",
+                "name": "Kaia",
+                "symbol": "KAIA",
+                "slug": "kaia"
+              }
+            }
+          },
+          {
+            "contract_address": "aurora",
+            "platform": {
+              "name": "Near",
+              "coin": {
+                "id": "6535",
+                "name": "NEAR Protocol",
+                "symbol": "NEAR",
+                "slug": "near-protocol"
+              }
+            }
+          },
+          {
+            "contract_address": "KT19at7rQUvyjxnZ2fBv7D9zc8rkyG7gAoU8",
+            "platform": {
+              "name": "Tezos",
+              "coin": {
+                "id": "2011",
+                "name": "Tezos",
+                "symbol": "XTZ",
+                "slug": "tezos"
+              }
+            }
+          },
+          {
+            "contract_address": "0x34a9c05b638020a07bb153bf624c8763bf8b4a86",
+            "platform": {
+              "name": "EthereumPoW",
+              "coin": {
+                "id": "21296",
+                "name": "EthereumPoW",
+                "symbol": "ETHW",
+                "slug": "ethereum-pow"
+              }
+            }
+          },
+          {
+            "contract_address": "0x49d36570d4e46f48e99674bd3fcc84644ddd6b96f7c741b1562b82f9e004dc7",
+            "platform": {
+              "name": "Starknet",
+              "coin": {
+                "id": "22691",
+                "name": "Starknet",
+                "symbol": "STRK",
+                "slug": "starknet-token"
+              }
+            }
+          },
+          {
+            "contract_address": "ibc/EA1D43981D5C9A1C4AAEA9C23BB1D4FA126BA9BC7020A25E0AE4AA841EA25DC5",
+            "platform": {
+              "name": "Osmosis",
+              "coin": {
+                "id": "12220",
+                "name": "Osmosis",
+                "symbol": "OSMO",
+                "slug": "osmosis"
+              }
+            }
+          },
+          {
+            "contract_address": "0x000000000000000000000000000000000000800A",
+            "platform": {
+              "name": "zkSync Era",
+              "coin": {
+                "id": "24091",
+                "name": "ZKsync",
+                "symbol": "ZK",
+                "slug": "zksync"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Arbitrum",
+              "coin": {
+                "id": "11841",
+                "name": "Arbitrum",
+                "symbol": "ARB",
+                "slug": "arbitrum"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Base",
+              "coin": {
+                "id": "27716",
+                "name": "Base",
+                "symbol": "-",
+                "slug": "base"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Linea",
+              "coin": {
+                "id": "27657",
+                "name": "Linea",
+                "symbol": "LINEA",
+                "slug": "linea"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Optimism",
+              "coin": {
+                "id": "11840",
+                "name": "Optimism",
+                "symbol": "OP",
+                "slug": "optimism-ethereum"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Blast",
+              "coin": {
+                "id": "28480",
+                "name": "Blast",
+                "symbol": "BLAST",
+                "slug": "blast"
+              }
+            }
+          },
+          {
+            "contract_address": "0x72af9f169b619d85a47dfa8fefbcd39de55c567d",
+            "platform": {
+              "name": "Sophon",
+              "coin": {
+                "id": "32087",
+                "name": "Sophon",
+                "symbol": "SOPH",
+                "slug": "sophon"
+              }
+            }
+          },
+          {
+            "contract_address": "0xf8f8b6283d7fa5b672b530cbb84fcccb4ff8dc40f8176ef4544ddb1f1952ad07",
+            "platform": {
+              "name": "Fuel Network",
+              "coin": {
+                "id": "24087",
+                "name": "Fuel Network",
+                "symbol": "FUEL",
+                "slug": "fuel-network"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Scroll",
+              "coin": {
+                "id": "26998",
+                "name": "Scroll",
+                "symbol": "SCR",
+                "slug": "scroll"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Unichain",
+              "coin": {
+                "id": "7083",
+                "name": "Uniswap",
+                "symbol": "UNI",
+                "slug": "uniswap"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "World Chain Mainnet",
+              "coin": {
+                "id": "13502",
+                "name": "Worldcoin",
+                "symbol": "WLD",
+                "slug": "worldcoin-org"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "zkLink Nova",
+              "coin": {
+                "id": "13039",
+                "name": "zkLink",
+                "symbol": "ZKL",
+                "slug": "zklink"
+              }
+            }
+          },
+          {
+            "contract_address": "0x6f9ec4f83ef69b923fa1dc00189e591728df0ac0",
+            "platform": {
+              "name": "Krown",
+              "coin": {
+                "id": "35141",
+                "name": "Krown Network",
+                "symbol": "KROWN",
+                "slug": "krown-network"
+              }
+            }
+          },
+          {
+            "contract_address": "0xCA326ae4fE47d07e7D20421170DADAcD92eD694C",
+            "platform": {
+              "name": "Anubis",
+              "coin": {
+                "id": "40093",
+                "name": "Anubis",
+                "symbol": "-",
+                "slug": "anubis"
+              }
+            }
+          },
+          {
+            "contract_address": "0x9253587505c3B7E7b9DEE118AE1AcB53eEC0E4b6",
+            "platform": {
+              "name": "Onyx",
+              "coin": {
+                "id": "18679",
+                "name": "Onyxcoin",
+                "symbol": "XCN",
+                "slug": "onyxcoin"
+              }
+            }
+          },
+          {
+            "contract_address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "platform": {
+              "name": "Robinhood Chain",
+              "coin": {
+                "id": "40670",
+                "name": "Robinhood",
+                "symbol": "-",
+                "slug": "robinhood-placeholder"
+              }
+            }
+          }
+        ],
+        "infinite_supply": true
+      },
+      {
+        "id": 39555,
+        "name": "Bridged ETH (NEAR Intents)",
+        "symbol": "ETH",
+        "category": "token",
+        "description": "Bridged ETH (NEAR Intents) (ETH) is a cryptocurrency and operates on the Near platform. Bridged ETH (NEAR Intents) has a current supply of 0. The last known price of Bridged ETH (NEAR Intents) is 1,667.39743915 USD and is up 6.40 over the last 24 hours. It is currently trading on 13 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://explorer.near-intents.org/.",
+        "slug": "bridged-eth-near-intents",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39555.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "defi",
+          "near-protocol-ecosystem",
+          "rehypothecated-crypto"
+        ],
+        "tag-names": [
+          "DeFi",
+          "Near Protocol Ecosystem",
+          "Rehypothecated Crypto"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://explorer.near-intents.org/"
+          ],
+          "twitter": [],
+          "message_board": [],
+          "chat": [],
+          "facebook": [],
+          "explorer": [
+            "https://nearblocks.io/token/eth.omft.near"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "6535",
+          "name": "NEAR Protocol",
+          "symbol": "NEAR",
+          "slug": "near-protocol",
+          "token_address": "eth.omft.near"
+        },
+        "date_added": "2026-02-09T14:51:15.000Z",
+        "twitter_username": "",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "eth.omft.near",
+            "platform": {
+              "name": "Near",
+              "coin": {
+                "id": "6535",
+                "name": "NEAR Protocol",
+                "symbol": "NEAR",
+                "slug": "near-protocol"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 29991,
+        "name": "The Infinite Garden",
+        "symbol": "ETH",
+        "category": "token",
+        "description": "The Infinite Garden (ETH) is a cryptocurrency launched in 2024and operates on the Ethereum platform. The Infinite Garden has a current supply of 10,000,000 with 0 in circulation. The last known price of The Infinite Garden is 0.00489764 USD and is up 0.00 over the last 24 hours. More information can be found at https://infinitegardentoken.com/.",
+        "slug": "the-infinite-garden",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/29991.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes"
+        ],
+        "tag-names": [
+          "Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY"
+        ],
+        "urls": {
+          "website": [
+            "https://infinitegardentoken.com/"
+          ],
+          "twitter": [
+            "https://twitter.com/EthGardenToken"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/infinitegarden",
+            "https://medium.com/@infinitegardentoken/eth-the-infinite-garden-712e66856e0c"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x5e21d1ee5cf0077b314c381720273ae82378d613",
+            "https://etherscan.io/address/0x5e21d1ee5cf0077b314c381720273ae82378d613"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x5e21d1ee5cf0077b314c381720273ae82378d613"
+        },
+        "date_added": "2024-03-20T07:20:55.000Z",
+        "twitter_username": "EthGardenToken",
+        "is_hidden": 0,
+        "date_launched": "2024-01-13T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x5e21d1ee5cf0077b314c381720273ae82378d613",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 10000000,
+        "infinite_supply": false
+      },
+      {
+        "id": 33661,
+        "name": "THE TICKER IS",
+        "symbol": "ETH",
+        "category": "token",
+        "description": "THE TICKER IS (ETH) is a cryptocurrency launched in 2024and operates on the Ethereum platform. THE TICKER IS has a current supply of 100,000,000,000 with 0 in circulation. The last known price of THE TICKER IS is 0.00000005 USD and is up 0.00 over the last 24 hours. More information can be found at http://thetickeriseth.vip/.",
+        "slug": "the-ticker-is",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/33661.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": null,
+        "tag-names": null,
+        "tag-groups": null,
+        "urls": {
+          "website": [
+            "http://thetickeriseth.vip/"
+          ],
+          "twitter": [
+            "https://twitter.com/TheTickerIsEth1"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/THETICKERISEth1"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0xC94729d93cB660BB346ce0084393015F99810919"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0xC94729d93cB660BB346ce0084393015F99810919"
+        },
+        "date_added": "2024-10-28T05:06:52.000Z",
+        "twitter_username": "TheTickerIsEth1",
+        "is_hidden": 0,
+        "date_launched": "2024-10-25T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0xC94729d93cB660BB346ce0084393015F99810919",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 100000000000,
+        "infinite_supply": false
+      },
+      {
+        "id": 37402,
+        "name": "Shrek2HulkSimbaAnusHannahMontanInu",
+        "symbol": "ETH",
+        "category": "token",
+        "description": "Shrek2HulkSimbaAnusHannahMontanInu (ETH) is a cryptocurrency launched in 2025and operates on the Ethereum platform. Shrek2HulkSimbaAnusHannahMontanInu has a current supply of 900,000,000 with 799,935,318 in circulation. The last known price of Shrek2HulkSimbaAnusHannahMontanInu is 0.00000801 USD and is up 0.00 over the last 24 hours. More information can be found at https://ethretarded.lol/.",
+        "slug": "shrek2hulksimbaanushannahmontaninu",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/37402.png",
+        "subreddit": "S2HSAHMI/",
+        "notice": "",
+        "tags": [
+          "memes"
+        ],
+        "tag-names": [
+          "Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY"
+        ],
+        "urls": {
+          "website": [
+            "https://ethretarded.lol/"
+          ],
+          "twitter": [
+            "https://twitter.com/s2hsahmireturns"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/RetardedEthPortal"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x666E3ED8a1995b2F1972b0187983E75b0c8978aB"
+          ],
+          "reddit": [
+            "https://reddit.com/r/S2HSAHMI/"
+          ],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x666E3ED8a1995b2F1972b0187983E75b0c8978aB"
+        },
+        "date_added": "2025-07-17T14:21:37.000Z",
+        "twitter_username": "s2hsahmireturns",
+        "is_hidden": 0,
+        "date_launched": "2025-05-28T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x666E3ED8a1995b2F1972b0187983E75b0c8978aB",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 900000000,
+        "self_reported_tags": [
+          "Retail",
+          "Derivatives",
+          "Entertainment",
+          "Memes",
+          "Ethereum Ecosystem",
+          "Web3",
+          "Token"
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 37697,
+        "name": "VitalikTrumpXiMuskPepeShrekMarioPacRoseETH9999Inu",
+        "symbol": "ETH",
+        "category": "token",
+        "description": "VitalikTrumpXiMuskPepeShrekMarioPacRoseETH9999Inu (ETH) is a cryptocurrency launched in 2025and operates on the Ethereum platform. VitalikTrumpXiMuskPepeShrekMarioPacRoseETH9999Inu has a current supply of 1,000,000,000,000,000 with 0 in circulation. The last known price of VitalikTrumpXiMuskPepeShrekMarioPacRoseETH9999Inu is 0 USD and is up 0.00 over the last 24 hours. More information can be found at https://eth9999.vip/.",
+        "slug": "vitaliktrumpximuskpepeshrekmariopacroseeth9999inu",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/37697.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes"
+        ],
+        "tag-names": [
+          "Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY"
+        ],
+        "urls": {
+          "website": [
+            "https://eth9999.vip/"
+          ],
+          "twitter": [
+            "https://twitter.com/ethvptx9999"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/ETHVTPX9999"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x9995dE128A10C537695e45d8DF40246bB1588EEe"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x9995de128a10c537695e45d8df40246bb1588eee"
+        },
+        "date_added": "2025-08-11T07:26:41.000Z",
+        "twitter_username": "ethvptx9999",
+        "is_hidden": 0,
+        "date_launched": "2025-08-09T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x9995de128a10c537695e45d8df40246bb1588eee",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 1000000000000000,
+        "infinite_supply": false
+      }
+    ],
+    "SOL": [
+      {
+        "id": 5426,
+        "name": "Solana",
+        "symbol": "SOL",
+        "category": "coin",
+        "description": "Solana (SOL) is a cryptocurrency launched in 2020. Solana has a current supply of 638,831,399.28887165 with 593,756,522.48624933 in circulation. The last known price of Solana is 61.96344831 USD and is up 5.71 over the last 24 hours. It is currently trading on 1195 active market(s) with $4,160,959,171.21 traded over the last 24 hours. More information can be found at https://solana.com.",
+        "slug": "solana",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png",
+        "subreddit": "solana",
+        "notice": "",
+        "tags": [
+          "pos",
+          "platform",
+          "solana-ecosystem",
+          "cms-holdings-portfolio",
+          "kenetic-capital-portfolio",
+          "alameda-research-portfolio",
+          "multicoin-capital-portfolio",
+          "okx-ventures-portfolio",
+          "layer-1",
+          "ftx-bankruptcy-estate",
+          "alleged-sec-securities",
+          "cmc-crypto-awards-2024",
+          "made-in-america",
+          "us-strategic-crypto-reserve",
+          "binance-ecosystem",
+          "binance-listing",
+          "sec-cftc-token-taxonomy",
+          "sec-cftc-digital-commodities",
+          "coinlist-launchpad"
+        ],
+        "tag-names": [
+          "PoS",
+          "Platform",
+          "Solana Ecosystem",
+          "CMS Holdings Portfolio",
+          "Kenetic Capital Portfolio",
+          "Alameda Research Portfolio",
+          "Multicoin Capital Portfolio",
+          "OKX Ventures Portfolio",
+          "Layer 1",
+          "FTX Bankruptcy Estate ",
+          "Alleged SEC Securities",
+          "CMC Crypto Awards 2024",
+          "Made in America",
+          "US Strategic Crypto Reserve",
+          "Binance Ecosystem",
+          "Binance Listing",
+          "SEC/CFTC Token Taxonomy",
+          "SEC/CFTC Digital Commodities",
+          "Coinlist Launchpad"
+        ],
+        "tag-groups": [
+          "ALGORITHM",
+          "CATEGORY",
+          "PLATFORM",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY",
+          "CATEGORY"
+        ],
+        "urls": {
+          "website": [
+            "https://solana.com"
+          ],
+          "twitter": [
+            "https://twitter.com/solana"
+          ],
+          "message_board": [
+            "https://solana.com/news",
+            "https://forums.solana.com"
+          ],
+          "chat": [
+            "https://solana.com/discord",
+            "https://t.me/solana"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://solscan.io/token/So11111111111111111111111111111111111111111",
+            "https://explorer.solana.com",
+            "https://solana.fm/",
+            "https://solscan.io/"
+          ],
+          "reddit": [
+            "https://reddit.com/r/solana"
+          ],
+          "technical_doc": [
+            "https://solana.com/solana-whitepaper.pdf"
+          ],
+          "source_code": [
+            "https://github.com/solana-labs"
+          ],
+          "announcement": [
+            "https://coinmarketcap.com/community/profile/Solana/"
+          ]
+        },
+        "platform": {
+          "id": "5426",
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "token_address": "So11111111111111111111111111111111111111111"
+        },
+        "date_added": "2020-04-10T00:00:00.000Z",
+        "twitter_username": "solana",
+        "is_hidden": 0,
+        "date_launched": "2020-03-16T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "So11111111111111111111111111111111111111111",
+            "platform": {
+              "name": "Solana",
+              "coin": {
+                "id": "5426",
+                "name": "Solana",
+                "symbol": "SOL",
+                "slug": "solana"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 525236893.3,
+        "self_reported_market_cap": 32545912353.691334,
+        "infinite_supply": true
+      },
+      {
+        "id": 16116,
+        "name": "Wrapped Solana",
+        "symbol": "SOL",
+        "category": "token",
+        "description": "Wrapped Solana (SOL) is a cryptocurrency and operates on the Solana platform. Wrapped Solana has a current supply of 1,830,660.34251542. The last known price of Wrapped Solana is 61.94366704 USD and is up 5.66 over the last 24 hours. It is currently trading on 15233 active market(s) with $323,578,122.16 traded over the last 24 hours. More information can be found at https://solana.com/.",
+        "slug": "wrapped-solana",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/16116.png",
+        "subreddit": "solana",
+        "notice": "",
+        "tags": [
+          "defi",
+          "ethereum-ecosystem",
+          "avalanche-ecosystem",
+          "solana-ecosystem",
+          "polygon-ecosystem",
+          "terra-ecosystem",
+          "near-protocol-ecosystem",
+          "bnb-chain-ecosystem",
+          "osmosis-ecosystem",
+          "rehypothecated-crypto",
+          "neon-evm-ecosystem",
+          "monad-ecosystem"
+        ],
+        "tag-names": [
+          "DeFi",
+          "Ethereum Ecosystem",
+          "Avalanche Ecosystem",
+          "Solana Ecosystem",
+          "Polygon Ecosystem",
+          "Terra Ecosystem",
+          "Near Protocol Ecosystem",
+          "BNB Chain Ecosystem",
+          "Osmosis Ecosystem",
+          "Rehypothecated Crypto",
+          "Neon EVM Ecosystem",
+          "Monad Ecosystem"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "PLATFORM",
+          "CATEGORY",
+          "PLATFORM",
+          "PLATFORM"
+        ],
+        "urls": {
+          "website": [
+            "https://solana.com/"
+          ],
+          "twitter": [
+            "https://twitter.com/solana"
+          ],
+          "message_board": [
+            "https://medium.com/solana-labs"
+          ],
+          "chat": [
+            "https://discordapp.com/invite/pquxPsq"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://solscan.io/token/So11111111111111111111111111111111111111112",
+            "https://bscscan.com/token/0x570a5d26f7765ecb712c0924e4de545b89fd43df",
+            "https://etherscan.io/token/0xD31a59c85aE9D8edEFeC411D448f90841571b89c",
+            "https://bscscan.com/token/0xfA54fF1a158B5189Ebba6ae130CEd6bbd3aEA76e"
+          ],
+          "reddit": [
+            "https://reddit.com/r/solana"
+          ],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "5426",
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "token_address": "So11111111111111111111111111111111111111112"
+        },
+        "date_added": "2021-12-16T04:30:23.000Z",
+        "twitter_username": "solana",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "So11111111111111111111111111111111111111112",
+            "platform": {
+              "name": "Solana",
+              "coin": {
+                "id": "5426",
+                "name": "Solana",
+                "symbol": "SOL",
+                "slug": "solana"
+              }
+            }
+          },
+          {
+            "contract_address": "0x570a5d26f7765ecb712c0924e4de545b89fd43df",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          },
+          {
+            "contract_address": "0xD31a59c85aE9D8edEFeC411D448f90841571b89c",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          },
+          {
+            "contract_address": "terra190tqwgqx7s8qrknz6kckct7v607cu068gfujpk",
+            "platform": {
+              "name": "Terra Classic",
+              "coin": {
+                "id": "4172",
+                "name": "Terra Classic",
+                "symbol": "LUNC",
+                "slug": "terra-luna"
+              }
+            }
+          },
+          {
+            "contract_address": "0xd93f7e271cb87c23aaa73edc008a79646d1f9912",
+            "platform": {
+              "name": "Polygon",
+              "coin": {
+                "id": "28321",
+                "name": "Polygon (prev. MATIC)",
+                "symbol": "POL",
+                "slug": "polygon-ecosystem-token"
+              }
+            }
+          },
+          {
+            "contract_address": "0xFE6B19286885a4F7F55AdAD09C3Cd1f906D2478F",
+            "platform": {
+              "name": "Avalanche C-Chain",
+              "coin": {
+                "id": "5805",
+                "name": "Avalanche",
+                "symbol": "AVAX",
+                "slug": "avalanche"
+              }
+            }
+          },
+          {
+            "contract_address": "sol.token.a11bd.near",
+            "platform": {
+              "name": "Near",
+              "coin": {
+                "id": "6535",
+                "name": "NEAR Protocol",
+                "symbol": "NEAR",
+                "slug": "near-protocol"
+              }
+            }
+          },
+          {
+            "contract_address": "0x5f38248f339bf4e84a2caf4e4c0552862dc9f82a",
+            "platform": {
+              "name": "Neon EVM",
+              "coin": {
+                "id": "23015",
+                "name": "Neon EVM",
+                "symbol": "NEON",
+                "slug": "neon"
+              }
+            }
+          },
+          {
+            "contract_address": "ibc/1E43D59E565D41FB4E54CA639B838FFD5BCFC20003D330A56CB1396231AA1CBA",
+            "platform": {
+              "name": "Osmosis",
+              "coin": {
+                "id": "12220",
+                "name": "Osmosis",
+                "symbol": "OSMO",
+                "slug": "osmosis"
+              }
+            }
+          },
+          {
+            "contract_address": "0xea17E5a9efEBf1477dB45082d67010E2245217f1",
+            "platform": {
+              "name": "Monad",
+              "coin": {
+                "id": "30495",
+                "name": "Monad",
+                "symbol": "MON",
+                "slug": "monad"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 591,
+        "name": "Solcoin",
+        "symbol": "SOL",
+        "category": "coin",
+        "description": "Solcoin (SOL) is a cryptocurrency . Users are able to generate SOL through the process of mining. Solcoin has a current supply of 289,168,250. The last known price of Solcoin is 0.00000232 USD and is up 0.00 over the last 24 hours.",
+        "slug": "solcoin",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/591.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "mineable"
+        ],
+        "tag-names": [
+          "Mineable"
+        ],
+        "tag-groups": [
+          "OTHERS"
+        ],
+        "urls": {
+          "website": [],
+          "twitter": [],
+          "message_board": [
+            "http://explorer.solcoin.net/chain/Solcoin"
+          ],
+          "chat": [],
+          "facebook": [],
+          "explorer": [
+            "http://explorer.solcoin.net/chain/Solcoin"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": null,
+        "date_added": "2014-09-07T00:00:00.000Z",
+        "twitter_username": "",
+        "is_hidden": 0,
+        "infinite_supply": false
+      },
+      {
+        "id": 3333,
+        "name": "Sola Token",
+        "symbol": "SOL",
+        "category": "token",
+        "description": "Sola Token (SOL) is a cryptocurrency and operates on the Ethereum platform. Sola Token has a current supply of 127,864,775 with 28,948,936.515258 in circulation. The last known price of Sola Token is 0.00057061 USD and is up 0.00 over the last 24 hours. More information can be found at https://sola.foundation/.",
+        "slug": "sola-token",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/3333.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": null,
+        "tag-names": null,
+        "tag-groups": null,
+        "urls": {
+          "website": [
+            "https://sola.foundation/"
+          ],
+          "twitter": [
+            "https://twitter.com/solaplatform"
+          ],
+          "message_board": [
+            "https://medium.com/solaplatform"
+          ],
+          "chat": [
+            "https://t.me/solaplatform"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x1f54638b7737193ffd86c19ec51907a7c41755d8",
+            "https://etherscan.io/address/0x1f54638b7737193ffd86c19ec51907a7c41755d8"
+          ],
+          "reddit": [],
+          "technical_doc": [
+            "https://sola.foundation/Sola_Whitepaper_V1-1_EN.pdf"
+          ],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x1f54638b7737193ffd86c19ec51907a7c41755d8"
+        },
+        "date_added": "2018-09-24T00:00:00.000Z",
+        "twitter_username": "solaplatform",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0x1f54638b7737193ffd86c19ec51907a7c41755d8",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 12003,
+        "name": "SOL RUNE - Rune.Game",
+        "symbol": "SOL",
+        "category": "token",
+        "description": "SOL RUNE - Rune.Game (SOL) is a cryptocurrency launched in 2021and operates on the BNB Smart Chain (BEP20) platform. SOL RUNE - Rune.Game has a current supply of 0. The last known price of SOL RUNE - Rune.Game is 0.29352748 USD and is up 0.00 over the last 24 hours. More information can be found at https://rune.game/sol.",
+        "slug": "sol-rune---rune-game",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/12003.png",
+        "subreddit": "RuneMetaverse",
+        "notice": "",
+        "tags": null,
+        "tag-names": null,
+        "tag-groups": null,
+        "urls": {
+          "website": [
+            "https://rune.game/sol"
+          ],
+          "twitter": [
+            "https://twitter.com/RuneMetaverse"
+          ],
+          "message_board": [
+            "https://runemetaverse.medium.com"
+          ],
+          "chat": [
+            "https://t.me/RuneMetaverse",
+            "https://discord.gg/rune"
+          ],
+          "facebook": [
+            "https://www.facebook.com/RuneMetaverse"
+          ],
+          "explorer": [
+            "https://bscscan.com/token/0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495",
+            "https://bscscan.com/address/0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495"
+          ],
+          "reddit": [
+            "https://reddit.com/r/RuneMetaverse"
+          ],
+          "technical_doc": [
+            "https://docs.rune.game/"
+          ],
+          "source_code": [
+            "https://github.com/runefarm"
+          ],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495"
+        },
+        "date_added": "2021-09-20T21:00:25.000Z",
+        "twitter_username": "RuneMetaverse",
+        "is_hidden": 0,
+        "date_launched": "2021-09-13T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "self_reported_tags": [
+          "Marketplace",
+          "VR/AR",
+          "Collectibles & NFTs",
+          "Decentralized Exchange (DEX) Token",
+          "DeFi",
+          "Gaming",
+          "Entertainment",
+          "Mobile",
+          "Payments",
+          "Staking",
+          "DApp",
+          "Ethereum Ecosystem",
+          "Yield Farming",
+          "Binance Chain",
+          "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+          "DEX",
+          "LP Tokens",
+          "Software",
+          "Metaverse",
+          "Polygon Ecosystem",
+          "Play To Earn"
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 28825,
+        "name": "SonicObamaLockheedMartin69Inu",
+        "symbol": "SOL",
+        "category": "token",
+        "description": "SonicObamaLockheedMartin69Inu (SOL) is a cryptocurrency launched in 2023and operates on the Solana platform. SonicObamaLockheedMartin69Inu has a current supply of 399,650,218,335,316 with 0 in circulation. The last known price of SonicObamaLockheedMartin69Inu is 0 USD and is up 0.00 over the last 24 hours. More information can be found at https;//sol.sex.",
+        "slug": "sonicobamalockheedmartin69inu",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/28825.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes"
+        ],
+        "tag-names": [
+          "Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY"
+        ],
+        "urls": {
+          "website": [
+            "https;//sol.sex"
+          ],
+          "twitter": [
+            "https://twitter.com/tickersolonsol"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/tickersol"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://solscan.io/token/NLBLjgKvSVtiporRdVEcyssTyr5oPRmjeajVJ4EGW9B"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "5426",
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "token_address": "NLBLjgKvSVtiporRdVEcyssTyr5oPRmjeajVJ4EGW9B"
+        },
+        "date_added": "2023-12-23T03:39:17.000Z",
+        "twitter_username": "tickersolonsol",
+        "is_hidden": 0,
+        "date_launched": "2023-12-18T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "NLBLjgKvSVtiporRdVEcyssTyr5oPRmjeajVJ4EGW9B",
+            "platform": {
+              "name": "Solana",
+              "coin": {
+                "id": "5426",
+                "name": "Solana",
+                "symbol": "SOL",
+                "slug": "solana"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 399650218335316,
+        "infinite_supply": false
+      },
+      {
+        "id": 28828,
+        "name": "BonkHoneyHNTMobileSOL",
+        "symbol": "SOL",
+        "category": "token",
+        "description": "BonkHoneyHNTMobileSOL (SOL) is a cryptocurrency launched in 2023and operates on the Solana platform. BonkHoneyHNTMobileSOL has a current supply of 100,000 with 0 in circulation. The last known price of BonkHoneyHNTMobileSOL is 0.05118832 USD and is up 0.00 over the last 24 hours. More information can be found at https://bhhntmsol.io/.",
+        "slug": "bonkhoneyhntmobilesol",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/28828.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": [
+          "memes"
+        ],
+        "tag-names": [
+          "Memes"
+        ],
+        "tag-groups": [
+          "INDUSTRY"
+        ],
+        "urls": {
+          "website": [
+            "https://bhhntmsol.io/"
+          ],
+          "twitter": [
+            "https://twitter.com/BHHNTMsol"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/BonkHoneyHNTMobileSOLs"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://solscan.io/token/5xehNjwuh8EZL2gtUC2jxapKzc94DDVyoMmpw2SbYrXb"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "5426",
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "token_address": "5xehNjwuh8EZL2gtUC2jxapKzc94DDVyoMmpw2SbYrXb"
+        },
+        "date_added": "2024-03-07T07:14:34.000Z",
+        "twitter_username": "BHHNTMsol",
+        "is_hidden": 0,
+        "date_launched": "2023-12-20T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "5xehNjwuh8EZL2gtUC2jxapKzc94DDVyoMmpw2SbYrXb",
+            "platform": {
+              "name": "Solana",
+              "coin": {
+                "id": "5426",
+                "name": "Solana",
+                "symbol": "SOL",
+                "slug": "solana"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      {
+        "id": 29905,
+        "name": "Solidify",
+        "symbol": "SOL",
+        "category": "token",
+        "description": "Solidify (SOL) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Solidify has a current supply of 200,000,000 with 0 in circulation. The last known price of Solidify is 0.00009578 USD and is up 0.00 over the last 24 hours. More information can be found at https://solidifysecurity.finance/.",
+        "slug": "solidify",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/29905.png",
+        "subreddit": "",
+        "notice": "",
+        "tags": null,
+        "tag-names": null,
+        "tag-groups": null,
+        "urls": {
+          "website": [
+            "https://solidifysecurity.finance/",
+            "https://solidifysecurity.finance/audit/"
+          ],
+          "twitter": [
+            "https://twitter.com/solidifySscan"
+          ],
+          "message_board": [],
+          "chat": [
+            "https://t.me/Solidifysecurity"
+          ],
+          "facebook": [],
+          "explorer": [
+            "https://etherscan.io/token/0x88490cE333E3F3AA384e5183836142490600DA8C",
+            "https://etherscan.io/address/0x88490cE333E3F3AA384e5183836142490600DA8C"
+          ],
+          "reddit": [],
+          "technical_doc": [],
+          "source_code": [],
+          "announcement": []
+        },
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x88490cE333E3F3AA384e5183836142490600DA8C"
+        },
+        "date_added": "2024-03-18T05:30:56.000Z",
+        "twitter_username": "solidifySscan",
+        "is_hidden": 0,
+        "date_launched": "2024-03-10T00:00:00.000Z",
+        "contract_address": [
+          {
+            "contract_address": "0x88490cE333E3F3AA384e5183836142490600DA8C",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          }
+        ],
+        "self_reported_circulating_supply": 200000000,
+        "infinite_supply": false
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-07T07:33:07.353Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 19,
+    "credit_count": 1,
+    "notice": null
+  }
+}
